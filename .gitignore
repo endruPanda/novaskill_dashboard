@@ -1,0 +1,11 @@
+# секреты
+.env
+service_account*.json
+*credentials*.json
+Ключи*
+
+# Vercel / Python
+.vercel/
+.venv/
+__pycache__/
+*.pyc
